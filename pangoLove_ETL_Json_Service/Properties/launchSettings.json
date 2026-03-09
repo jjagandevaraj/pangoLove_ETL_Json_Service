@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "pangoLove_ETL_Json_Service": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "AZURE_STORAGE_CONNECTION_STRING": "YOUR_CONNECTIONSTRING_FROM_YOUR_AZURE_PORTAL_ACCOUNT",
+        "BLOB_CONTAINER": "research-data",
+        "BLOB_NAME": "pangolove_articles_1.txt"
+      }
+    }
+  }
+}
